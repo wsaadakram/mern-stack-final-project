@@ -1,0 +1,21 @@
+[build]
+  publish = "client/build"
+  command = "npm --prefix client run build"
+
+# SPA fallback so client-side routing works
+[[redirects]]
+  from = "/*"
+  to = "/index.html"
+  status = 200
+
+[build]
+  command = "npm --prefix client run build"
+  publish = "client/build"
+
+[[redirects]]
+  from = "/api/*"
+  to = "http://localhost:5000/:splat"
+  status = 200
+  force = true
+
+

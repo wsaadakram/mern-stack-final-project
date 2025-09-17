@@ -1,0 +1,9 @@
+client/node_modules/
+server/node_modules/
+client/build/
+*.env
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.DS_Store
+Thumbs.db
